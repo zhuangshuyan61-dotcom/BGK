@@ -1,0 +1,6 @@
+{
+  "name": "小学一年级乘除法口算",
+  "description": "专为小学一年级及低年级学生设计的多功能乘除法口算学习与练习工具，提供有趣的视觉展示、等级关卡、成就奖励和语音发音。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
